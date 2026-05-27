@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="preload" href="./assets/fonts/CorporateA-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<title>AVTR</title>
+		<script type="module" crossorigin="" src="./js/index.min.js?v=1779879602945"></script>
+		<link rel="stylesheet" crossorigin="" href="./css/index.min.css?v=1779879602945">
+		<link rel="preload" as="style" href="./css/webfonts.min.css">
+		<link rel="stylesheet" media="print" onload="this.onload=null;this.removeAttribute('media');" href="./css/webfonts.min.css">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header class="header" data-fls-header="">
+				<div class="header__container">
+					<div class="header__menu menu">
+						<button class="menu__icon icon-menu" type="button" data-fls-menu="">
+							<span></span>
+						</button>
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a class="menu__link menu__link--active" href="#">Home</a>
+								</li>
+								<li class="menu__item">
+									<a class="menu__link" href="#">About</a>
+								</li>
+								<li class="menu__item">
+									<a class="menu__link" href="#">Blog</a>
+								</li>
+								<li class="menu__item">
+									<a class="menu__link" href="#">Contacts</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+					<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+					<div class="header__logo">
+						<img class="header__logo-image" src="./assets/img/logo.svg" alt="Logo">
+					</div>
+					<ul class="header__socials socials" data-fls-dynamic=".menu__list, 520">
+						<li class="socials__item">
+							<a class="socials__link --icon-twitter" href="#" target="_blank"></a>
+						</li>
+						<li class="socials__item">
+							<a class="socials__link --icon-google" href="#" target="_blank"></a>
+						</li>
+						<li class="socials__item">
+							<a class="socials__link --icon-facebook" href="#" target="_blank"></a>
+						</li>
+					</ul>
+				</div>
+			</header>
+			<main class="page">
+				<div class="index" data-fls-index="">
+					<section class="hero" data-fls-hero="">
+						<div class="hero__body">
+							<div class="hero__picture">
+								<picture>
+									<source media="(max-width: 600px)" srcset="./assets/img/hero/bg-600.webp" type="image/webp">
+									<source media="(max-width: 1200px)" srcset="./assets/img/hero/bg-1200.webp" type="image/webp">
+									<img class="hero__image" alt="Image" src="./assets/img/hero/bg.webp">
+								</picture>
+							</div>
+							<div class="hero__wrap">
+								<h1 class="hero__title h1">The VISION AVTR</h1>
+								<div class="hero__text text text--big">
+									<p>Inspered by the future</p>
+								</div>
+								<div class="hero__promo">
+									<img class="hero__promo-image" src="./assets/img/hero/01.svg" alt="Image">
+								</div>
+							</div>
+						</div>
+					</section>
+					<section class="concept" data-fls-concept="">
+						<div class="concept__container">
+							<div class="concept__wrap">
+								<h2 class="concept__title h2">CONCEPT</h2>
+								<div class="concept__text text text--big">
+									<p>
+										Electromobility in harmony with man and nature. Ecological organic battery technology and a
+					well-thought-out operating
+					strategy of the VISION AVTR concept car.
+									</p>
+								</div>
+								<div class="concept__picture">
+									<picture>
+										<source media="(max-width: 600px)" srcset="./assets/img/concept/02-600.webp" type="image/webp">
+										<img class="concept__image" alt="Image" src="./assets/img/concept/02.webp">
+									</picture>
+								</div>
+							</div>
+						</div>
+					</section>
+					<section class="premier" data-fls-premier="">
+						<div class="premier__container">
+							<div class="premier__left left-premier">
+								<h2 class="left-premier__title h2">premier</h2>
+								<div class="left-premier__text text">
+									<p>
+										At CES 2020, a new concept Mercedes-Benz was presented - VISION AVTR. The futuristic concept of the
+					presented electric
+					car unites people, nature and the car in a unique way.
+									</p>
+									<p>
+										Ola Källenius, Chairman of the Board of Management of Daimler AG and Mercedes-Benz AG, presented the
+					concept car in a
+					speech together with Oscar winner and creator of the film Avatar, James Cameron.
+									</p>
+									<p>
+										It was the philosophy established by the cult director in the science fiction film that became the basis
+					for the
+					creation of VISION AVTR.
+									</p>
+								</div>
+								<div class="left-premier__picture">
+									<picture>
+										<img class="left-premier__image" alt="Image" src="./assets/img/premier/03.webp">
+									</picture>
+								</div>
+								<a class="left-premier__button button" href="#">more</a>
+							</div>
+							<div class="premier__right right-premier">
+								<div class="right-premier__picture">
+									<picture>
+										<img class="right-premier__image" alt="Image" src="./assets/img/premier/04.webp">
+									</picture>
+								</div>
+								<div class="right-premier__text text">
+									<p>
+										"Mercedes-Benz has always been one of the most technologically advanced premium brands. Now is the time
+					to combine
+					luxury and sustainability. Only then will we be able to meet the standards of the future."
+									</p>
+								</div>
+							</div>
+						</div>
+					</section>
+					<section class="video" data-fls-video="">
+						<div class="video__container">
+							<div class="video__picture">
+								<picture>
+									<source media="(max-width: 600px)" srcset="./assets/img/video/05-600.webp" type="image/webp">
+									<img class="video__image" alt="Image" src="./assets/img/video/05.webp">
+								</picture>
+							</div>
+							<a class="video__button button --icon-polygon" href="#" data-fls-popup-link="popup" data-fls-popup-youtube="q7T5rAMqyd4">play
+			video</a>
+						</div>
+					</section>
+					<div class="popup" data-fls-popup="popup" aria-hidden="true">
+						<div class="popup__wrapper" data-fls-popup-wrapper="">
+							<div class="popup__body" data-fls-popup-body="">
+								<div class="popup__wrap">
+									<h3 class="popup__title">Video presentation AVTR</h3>
+									<button class="popup__close --icon-close" data-fls-popup-close="" type="button"></button>
+								</div>
+								<div class="popup__text" data-fls-popup-content=""><!-- Контент --></div>
+							</div>
+						</div>
+					</div>
+					<section class="interion" data-fls-interion="">
+						<div class="interion__container">
+							<div class="interion__left left-interion">
+								<h2 class="left-interion__title h2">INTERIOR & EXTERIOR</h2>
+								<div class="left-interion__text text">
+									<p>The VISION AVTR design is the embodiment of eco-friendliness</p>
+									<p>
+										The innovative VISION AVTR concept combines sustainable design, interior design, and user experience. The
+					entire design
+					process was focused on a specific outcome: a unique experience for the driver and passengers. The goal
+					was to create a
+					unique space in which passengers have a biometric connection with each other, the vehicle, and the world
+					around them.
+									</p>
+									<p>
+										A side opening on the outside passes through the inside, creating an endless loop, inspired by the sacred
+					connection
+					between the Na'vi people in the film Avatar and their natural habitat.
+									</p>
+									<p>
+										With its elongated "One Bow" design and organic design philosophy, the VISION AVTR represents a radically
+					new era in
+					automotive engineering. Thus, by evolving from the concept of mindfulness to a unique fusion of human and
+					vehicle,
+					Mercedes-Benz engineers have created the VISION AVTR electric concept car.
+									</p>
+								</div>
+							</div>
+							<div class="interion__right right-interion">
+								<div class="right-interion__picture">
+									<picture>
+										<source media="(max-width: 600px)" srcset="./assets/img/interion/06-600.webp" type="image/webp">
+										<img class="right-interion__image" alt="Image" src="./assets/img/interion/06.webp">
+									</picture>
+								</div>
+								<div class="right-interion__wrap wrap-right">
+									<div class="wrap-right__text text">
+										<p>
+											A sleek continuation of the exterior's minimalist design are the front seats, crafted in a very
+						organic shape
+						reminiscent of the leafy hammocks of the planet Pandora. The center console symbolizes the Tree of
+						Souls, the Na'vi's
+						most sacred site. The control panel is intuitive and incredibly functional.
+										</p>
+									</div>
+									<div class="wrap-right__picture">
+										<picture>
+											<img class="wrap-right__image" alt="Image" src="./assets/img/interion/07.webp">
+										</picture>
+									</div>
+								</div>
+							</div>
+						</div>
+					</section>
+					<section class="carusiel" data-fls-carusiel="">
+						<div class="carusiel__slider carusiel-slider swiper" data-fls-slider="">
+							<div class="carusiel-slider__wrapper swiper-wrapper">
+								<div class="carusiel-slider__slide swiper-slide">
+									<div class="carusiel-slider__picture">
+										<picture>
+											<img class="carusiel-slider__image" alt="Image" src="./assets/img/carusiel/01.webp">
+										</picture>
+									</div>
+								</div>
+								<div class="carusiel-slider__slide swiper-slide">
+									<div class="carusiel-slider__picture">
+										<picture>
+											<img class="carusiel-slider__image" alt="Image" src="./assets/img/carusiel/02.webp">
+										</picture>
+									</div>
+								</div>
+								<div class="carusiel-slider__slide swiper-slide">
+									<div class="carusiel-slider__picture">
+										<picture>
+											<img class="carusiel-slider__image" alt="Image" src="./assets/img/carusiel/03.webp">
+										</picture>
+									</div>
+								</div>
+								<div class="carusiel-slider__slide swiper-slide">
+									<div class="carusiel-slider__picture">
+										<picture>
+											<img class="carusiel-slider__image" alt="Image" src="./assets/img/carusiel/04.webp">
+										</picture>
+									</div>
+								</div>
+								<div class="carusiel-slider__slide swiper-slide">
+									<div class="carusiel-slider__picture">
+										<picture>
+											<img class="carusiel-slider__image" alt="Image" src="./assets/img/carusiel/01.webp">
+										</picture>
+									</div>
+								</div>
+								<div class="carusiel-slider__slide swiper-slide">
+									<div class="carusiel-slider__picture">
+										<picture>
+											<img class="carusiel-slider__image" alt="Image" src="./assets/img/carusiel/02.webp">
+										</picture>
+									</div>
+								</div>
+								<div class="carusiel-slider__slide swiper-slide">
+									<div class="carusiel-slider__picture">
+										<picture>
+											<img class="carusiel-slider__image" alt="Image" src="./assets/img/carusiel/03.webp">
+										</picture>
+									</div>
+								</div>
+								<div class="carusiel-slider__slide swiper-slide">
+									<div class="carusiel-slider__picture">
+										<picture>
+											<img class="carusiel-slider__image" alt="Image" src="./assets/img/carusiel/04.webp">
+										</picture>
+									</div>
+								</div>
+							</div>
+							<div class="carusiel-slider__nav">
+								<button class="swiper-btn-prev" type="button">
+									<svg width="51" height="8" viewbox="0 0 51 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M4.03516 7.21683C3.83989 7.4121 3.52339 7.4121 3.32812 7.21683L0.146484 4.03519C-0.0487785 3.83993 -0.0487785 3.52342 0.146484 3.32816L3.32812 0.146522C3.52339 -0.0487401 3.83989 -0.0487401 4.03516 0.146522C4.23042 0.341784 4.23042 0.658291 4.03516 0.853553L1.70703 3.18168L50.5 3.18168V4.18168L1.70703 4.18168L4.03516 6.5098C4.23042 6.70507 4.23042 7.02157 4.03516 7.21683Z"></path>
+									</svg>
+								</button>
+								<button class="swiper-btn-next" type="button">
+									<svg width="51" height="8" viewbox="0 0 51 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M46.4648 0.146447C46.6601 -0.0488155 46.9766 -0.0488155 47.1719 0.146447L50.3535 3.32809C50.5488 3.52335 50.5488 3.83986 50.3535 4.03512L47.1719 7.21676C46.9766 7.41202 46.6601 7.41202 46.4648 7.21676C46.2696 7.0215 46.2696 6.70499 46.4648 6.50973L48.793 4.1816L0 4.1816L0 3.1816L48.793 3.1816L46.4648 0.853478C46.2696 0.658216 46.2696 0.341709 46.4648 0.146447Z"></path>
+									</svg>
+								</button>
+							</div>
+						</div>
+					</section>
+					<section class="description" data-fls-description="">
+						<div class="description__container">
+							<div class="description__left">
+								<div class="description__text text">
+									<p>
+										In addition, the control center is positioned in such a way that it is easily accessible to both the
+					driver and
+					passenger, as well as to rear passengers.
+									</p>
+									<p>
+										In this way, VISION AVTR establishes a close biometric connection with the driver and helps to increase
+					awareness of the
+					surrounding situation.
+									</p>
+								</div>
+							</div>
+							<div class="description__right">
+								<div class="description__text text">
+									<p>
+										The rear seats and roof lining are covered in a special color-changing fabric. Depending on the lighting,
+					the fabric can
+					appear dark blue or a delicate light blue.
+									</p>
+									<p>
+										But beyond that, the eco-friendliness of the electric vehicle's interior is enhanced by the use of
+					DINAMICA® vegetarian
+					leather – the first and only microfiber that guarantees eco-efficiency throughout the entire production
+					cycle.
+									</p>
+									<p>
+										DINAMICA® is a recycled material made from old clothes, fabrics and PET plastic bottles.
+									</p>
+								</div>
+							</div>
+						</div>
+					</section>
+					<section class="promo" data-fls-promo="">
+						<div class="promo__picture">
+							<picture>
+								<source media="(max-width: 600px)" srcset="./assets/img/promo/01-600.webp" type="image/webp">
+								<source media="(max-width: 1200px)" srcset="./assets/img/promo/01-1200.webp" type="image/webp">
+								<img class="promo__image" alt="Image" src="./assets/img/promo/01.webp">
+							</picture>
+						</div>
+					</section>
+				</div>
+			</main>
+			<footer class="footer" data-fls-footer="">
+				<div class="footer__container">
+					<a class="footer__link text" href="#">Privacy Policy</a>
+					<div class="footer__picture">
+						<img class="footer__image" src="./assets/img/logo.svg" alt="Image">
+					</div>
+					<ul class="footer__socials socials">
+						<li class="socials__item">
+							<a class="socials__link --icon-twitter" href="#" target="_blank"></a>
+						</li>
+						<li class="socials__item">
+							<a class="socials__link --icon-google" href="#" target="_blank"></a>
+						</li>
+						<li class="socials__item">
+							<a class="socials__link --icon-facebook" href="#" target="_blank"></a>
+						</li>
+					</ul>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>
